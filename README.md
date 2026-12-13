@@ -11,10 +11,6 @@ I enjoy exploring real-world datasets, experimenting with different approaches, 
 <p align="left">
   <a href="https://www.linkedin.com/in/fatma-shrife-63b646294/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://fatmasherifportfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-111111?style=flat&logo=vercel&logoColor=white" />
-  </a>
   <a href="https://github.com/Fatma-Shrief-219">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" />
   </a>
