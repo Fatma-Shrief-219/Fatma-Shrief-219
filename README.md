@@ -9,8 +9,9 @@ My interests span **Data Science, Data Analytics, Machine Learning, Data Enginee
 I enjoy exploring real-world datasets, experimenting with different approaches, and building projects that connect data analysis, intelligent models, and practical applications.
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/fatma-shrife-63b646294/">
+  <a href="https://www.linkedin.com/in/fatma-shrief/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/Fatma-Shrief-219">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" />
   </a>
@@ -240,7 +241,7 @@ I'm always open to connecting with people in Data Science, Analytics, AI, and te
 **Fatma Shrief**  
 Cairo, Egypt
 
-- **LinkedIn:** [Connect with me]([https://www.linkedin.com/in/fatma-shrife-63b646294/](https://www.linkedin.com/in/fatma-shrief/))
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/fatma-shrief/)
 - **GitHub:** [Fatma-Shrief-219](https://github.com/Fatma-Shrief-219)
 - **Email:** [fatmashrife602@gmail.com](mailto:fatmashrife602@gmail.com)
 
