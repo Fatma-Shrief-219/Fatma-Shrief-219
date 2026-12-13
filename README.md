@@ -69,12 +69,6 @@ A data engineering project focused on processing and organizing California energ
 
 [View Repository](https://github.com/Fatma-Shrief-219/California-Energy-Data-Engineering-Pipeline)
 
-### NYC Taxi Data Engineering Pipeline
-
-A data engineering project exploring NYC taxi data and pipeline development, with a focus on structured data processing.
-
-[View Repository](https://github.com/Fatma-Shrief-219/NYC-Taxi-Data-Engineering-Pipeline)
-
 ### Bank Marketing Predictive Analytics
 
 An analytical and predictive modeling project exploring bank marketing data and machine learning applications.
@@ -153,34 +147,6 @@ A geospatial visualization project combining global air quality information and 
 - Global AQI and PM2.5 visualization.
 - Interactive mapping using Leaflet.
 - Choropleth mapping of Egypt's 27 governorates using R, ggplot2, and sf.
-
----
-
-## Software & Other Technical Projects
-
-### ARVIX – Car Rental Management Platform
-
-A full-stack web application for browsing and booking rental cars, including user authentication and an administrative interface.
-
-[View Repository](https://github.com/Fatma-Shrief-219/ARVIX)
-
-### Network Monitoring & Tracking Application
-
-A Python GUI-based network monitoring application built on Kali Linux, using Nmap, Netdiscover, and Tcpdump to monitor ports and services and detect rogue devices.
-
-[View Repository](https://github.com/Fatma-Shrief-219/Monitor-and-Trackine-App-ports-services-rouge-devices-and-give-advice-)
-
-### Cinema Ticket Booking System – SQL Server
-
-A database project for managing movies, users, and seat reservations using SQL queries and stored procedures.
-
-### Restaurant Management System – C++
-
-A console-based application applying object-oriented programming concepts, including inheritance and encapsulation, to manage menu items and orders.
-
-### Cisco Network Design
-
-A simulated multi-branch network topology designed using Cisco Packet Tracer, including routing and IP configuration.
 
 ---
 
