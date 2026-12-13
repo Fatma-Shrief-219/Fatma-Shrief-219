@@ -240,7 +240,7 @@ I'm always open to connecting with people in Data Science, Analytics, AI, and te
 **Fatma Shrief**  
 Cairo, Egypt
 
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/fatma-shrife-63b646294/)
+- **LinkedIn:** [Connect with me]([https://www.linkedin.com/in/fatma-shrife-63b646294/](https://www.linkedin.com/in/fatma-shrief/))
 - **GitHub:** [Fatma-Shrief-219](https://github.com/Fatma-Shrief-219)
 - **Email:** [fatmashrife602@gmail.com](mailto:fatmashrife602@gmail.com)
 
